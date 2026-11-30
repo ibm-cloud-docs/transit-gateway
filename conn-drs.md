@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-11-30"
 
 keywords: dynamic route server, BGP, GRE, connection, spoke
 
@@ -92,7 +92,7 @@ Where:
 :   Specifies a dynamic route server connection.
 
 `--cidr`
-:   Optional: CIDR block for GRE tunnel IP addresses. Must be at least a `/26` subnet using RFC 1918 private address space and must not overlap with dynamic route server appliance VNI subnets or other connection CIDRs on the transit gateway. If not specified, the default range `198.19.174.0/23` is used.
+:   Optional: CIDR block for GRE tunnel IP addresses. Must be at least a `/26` subnet using [RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918){: external} private address space and must not overlap with dynamic route server appliance VNI subnets or other connection CIDRs on the transit gateway. If not specified, the default range `198.19.174.0/23` is used.
 
 The `--zone` and `--default-prefix-filter` flags are not supported for dynamic route server connections. The `--zone` flag is ignored if specified, while specifying `--default-prefix-filter` returns an error.
 {: note}

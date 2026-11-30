@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-11-30"
 
 keywords: VPN gateway, regional VPN, regional connection, zone failover, spoke
 
@@ -97,7 +97,7 @@ Where:
 :   Specifies a VPN gateway connection.
 
 `--cidr`
-:   Optional: CIDR block for GRE tunnel IP addresses. Must be at least a `/27` subnet using RFC 1918 private address space and must not overlap with other connection CIDRs on the transit gateway. If not specified, `198.19.174.0/23` is used.
+:   Optional: CIDR block for GRE tunnel IP addresses. Must be at least a `/27` subnet using [RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918){: external} private address space and must not overlap with other connection CIDRs on the transit gateway. If not specified, `198.19.174.0/23` is used.
 
 ### Example
 {: #vpn-regional-connection-cli-example}
