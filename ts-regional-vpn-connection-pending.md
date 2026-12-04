@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: VPN gateway, regional VPN, connection pending, connection error, troubleshoot
 
@@ -19,12 +19,15 @@ content-type: troubleshoot
 {: troubleshoot}
 {: support}
 
+Learn how to resolve a regional VPN gateway connection to a transit gateway that stays in pending state or changes to error state in {{site.data.keyword.cloud}}.
+{: shortdesc}
+
 After you create a VPN gateway connection to a transit gateway using a regional VPN gateway, the connection status remains `pending` for longer than expected or transitions to `error`.
 {: tsSymptoms}
 
 A regional VPN connection requires the transit gateway to establish redundant GRE tunnels to both VPN appliances, one per zone. The connection status changes to `attached` only after the transit gateway provisions all tunnels and establishes eBGP sessions with the VPN appliances.
 
-The connection may stay in `pending` or move to `error` for the following reasons:
+The connection might stay in `pending` or move to `error` for the following reasons:
 {: tsCauses}
 
 - The VPN gateway is not in `stable` lifecycle state when the connection is created.

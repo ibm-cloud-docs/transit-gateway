@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Changing your configuration
+# Updating transit gateway settings in {{site.data.keyword.cloud_notm}}
 {: #change-configuration}
 
-You can change your transit gateway name, routing type, and other settings by using the UI, CLI, API, or Terraform.
+Learn how to change your transit gateway name, routing type, and other settings after provisioning in {{site.data.keyword.cloud}} by using the UI, CLI, API, or Terraform.
 {: shortdesc}
 
 ## Changing your configuration in the UI
@@ -103,7 +103,7 @@ ibmcloud tg gwu $gateway --routing global
 
 You can update your transit gateway's name, global parameters, or both with the API.
 
-### Example Request
+### Example request
 {: #change-configuration-api-request-example}
 
 This example illustrates changing your configuration with the API:
@@ -121,7 +121,7 @@ PATCH /transit_gateways/{id}
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #change-configuration-api-response-example}
 
 This response indicates that the transit gateway was updated successfully:

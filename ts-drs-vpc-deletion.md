@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: dynamic route server, troubleshoot, delete, VPC connection, detached, cross-account
 
@@ -23,7 +23,10 @@ content-type: troubleshoot
 [Dynamic Route Server for VPC is a beta feature](/docs/transit-gateway?topic=transit-gateway-transit-gateway-release-notes#transit-gateway-drs) that is available for evaluation and testing purposes to select customers. Access is restricted to allowlisted accounts.
 {: beta}
 
-After removing a dynamic route server connection, you are unable to delete the VPC connection from the transit gateway. In a cross-account scenario, the gateway owner may see the dynamic route server connection in a `Detached` state even after the network owner has removed it from their side.
+Learn how to resolve a failure to delete a VPC connection from a transit gateway after you remove a dynamic route server connection in {{site.data.keyword.cloud}}.
+{: shortdesc}
+
+After removing a dynamic route server connection, you are unable to delete the VPC connection from the transit gateway. In a cross-account scenario, the gateway owner might see the dynamic route server connection in a `Detached` state even after the network owner has removed it from their side.
 {: tsSymptoms}
 
 There is a strict ordering dependency between a dynamic route server connection and its host VPC connection:

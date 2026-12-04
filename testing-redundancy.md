@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-08"
+lastupdated: "2026-12-04"
 
 keywords: redundancy, testing, BGP, GRE, failover, AS path prepending, prefix filter
 
@@ -12,11 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Testing redundancy for Transit Gateway connections
+# Verifying redundancy for transit gateway connections
 {: #testing-redundancy}
 
-Redundancy testing helps verify that traffic continues to flow when a path or routing session becomes unavailable. Because customer network designs vary, there is no single recommended testing method. Choose an approach that aligns with your network architecture and operational requirements.
+Learn how to test transit gateway connection redundancy by simulating failures and verifying that traffic continues to flow when a path fails.
 {: shortdesc}
+
+Because customer network designs vary, there is no single recommended testing method. Choose an approach that aligns with your network architecture and operational requirements.
 
 Before testing, verify that redundant paths are configured and operational. You can use a [route report](/docs/transit-gateway?topic=transit-gateway-route-reports) to confirm the current routing state. Monitor routing and traffic throughout the test to confirm that failover occurs as expected and that connectivity is maintained. For more information about planning redundant connections, see [Planning for IBM Cloud Transit Gateway](/docs/transit-gateway?topic=transit-gateway-helpful-tips).
 

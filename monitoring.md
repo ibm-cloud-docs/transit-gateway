@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-24"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -10,11 +10,15 @@ subcollection: transit-gateway
 
 ---
 
-# Monitoring Transit Gateway
+{{site.data.keyword.attribute-definition-list}}
+
+# Monitoring metrics for {{site.data.keyword.tg_full_notm}}
 {: #monitoring}
 
-[IBM Cloud Monitoring](https://www.ibm.com/products/cloud-monitoring){: external} is a cloud-native and container-intelligent management system that you can include as part of your IBM Cloud architecture. Use it to gain operational visibility into the performance and health of your applications, services, and platforms. It offers administrators, DevOps teams, and developers full-stack telemetry with advanced features to monitor and troubleshoot, define alerts, and design custom dashboards.
+Use {{site.data.keyword.cloud}} Monitoring to gain operational visibility into the performance and health of {{site.data.keyword.tg_full_notm}} and to troubleshoot issues.
 {: shortdesc}
+
+[IBM Cloud Monitoring](https://www.ibm.com/products/cloud-monitoring){: external} is a cloud-native and container-intelligent management system that you can include as part of your IBM Cloud architecture. It offers administrators, DevOps teams, and developers full-stack telemetry with advanced features to monitor and troubleshoot, define alerts, and design custom dashboards.
 
 Service Metrics enable gathering usage and status metrics. Metrics datasets are available on a metrics-enabled instance in the same region. You can visualize and analyze metrics from the respective metrics-enabled instance.
 

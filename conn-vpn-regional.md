@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-04"
 
 keywords: VPN gateway, regional VPN, regional connection, zone failover, spoke
 
@@ -12,13 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Connecting a regional VPN gateway
+# Connecting a regional VPN gateway to {{site.data.keyword.tg_full_notm}}
 {: #vpn-regional-connection}
 
-You can attach a regional VPN gateway to a transit gateway as a spoke connection. A regional VPN gateway provides zone-level resiliency by deploying two VPN appliances in separate zones within the same region. If one zone becomes unavailable, traffic automatically fails over to the appliance in the healthy zone—without requiring you to create multiple VPN gateways or specify a zone when creating the connection.
+Attach a regional VPN gateway to a transit gateway as a spoke connection to get zone-level resiliency and automatic failover within the same region.
 {: shortdesc}
 
-Unlike a zonal VPN connection, a regional VPN connection does not require an availability zone as an input. The zone for each tunnel is derived automatically from the VPN gateway's member configuration. For a zone layout and a comparison of zonal and regional gateways, see [VPN gateway overview](/docs/vpc?topic=vpc-using-vpn#use-case-9-vpn).
+A regional VPN gateway deploys two VPN appliances in separate zones within the same region. If one zone becomes unavailable, traffic fails over to the appliance in the healthy zone. Unlike a zonal VPN connection, a regional VPN connection does not require an availability zone as an input, and you don't need to create multiple VPN gateways. The zone for each tunnel is derived automatically from the VPN gateway's member configuration. For a zone layout and a comparison of zonal and regional gateways, see [VPN gateway overview](/docs/vpc?topic=vpc-using-vpn#use-case-9-vpn).
 
 ## Before you begin
 {: #vpn-regional-connection-prereqs}

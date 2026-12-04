@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-09-15"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using redundancy groups
+# Managing redundancy groups in {{site.data.keyword.tg_full_notm}}
 {: #using-redundancy-groups}
 
-You manage redundancy groups by creating or updating transit gateways that share a group name. A redundancy group is not a separate resource. Instead, it is a shared configuration that is defined on each transit gateway.
+Learn how to manage redundancy groups in {{site.data.keyword.tg_full}} by creating or updating transit gateways that share a group name, and view details.
 {: shortdesc}
+
+A redundancy group is not a separate resource. Instead, it is a shared configuration that is defined on each transit gateway.
 
 Before configuring redundancy groups, review [Redundancy group considerations](/docs/transit-gateway?topic=transit-gateway-helpful-tips) to ensure that your network connections and routing are configured correctly for redundancy.
 {: important}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords: Transit Gateway
 
@@ -15,8 +15,10 @@ subcollection: transit-gateway
 # Understanding data portability for Transit Gateway
 {: #data-portability}
 
-[Data portability](#x2113280){: term} involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
+Learn how to export your {{site.data.keyword.tg_full}} configuration data to implement similar workloads on other service providers or on-premises software.
 {: shortdesc}
+
+[Data portability](#x2113280){: term} involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
 
 ## Responsibilities
 {: #data-portability-responsibilities}

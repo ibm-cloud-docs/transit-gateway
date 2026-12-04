@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: faq, faqs, questions
 
@@ -12,16 +12,16 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for IBM Cloud Transit Gateway
+# FAQ for {{site.data.keyword.tg_full_notm}}
 {: #faqs-for-transit-gateway}
 
-These frequently asked questions can help you when working with the {{site.data.keyword.tg_full}}.
+Get answers to common questions about {{site.data.keyword.tg_full}}, including how it differs from Direct Link, pricing, routing, and redundancy groups.
 {: shortdesc}
 
 ## General
 {: #faqs-general}
 
-### What are the differences between IBM Cloud Transit Gateway and IBM Cloud Direct Link?
+### What are the differences between {{site.data.keyword.tg_full_notm}} and {{site.data.keyword.cloud_notm}} Direct Link?
 {: #differences}
 {: faq}
 {: support}
@@ -52,7 +52,7 @@ The {{site.data.keyword.cloud_notm}} infrastructure manages all transit gateways
 {: faq}
 {: #client-impact}
 
-Capacity management handles the overall available capacity on the transit gateway and is subject to our weekly capacity management review. When the device reaches roughly a 50% load, we augment the connectivity to the device.
+Capacity management handles the overall available capacity on the transit gateway and is subject to a weekly capacity management review. When the device reaches roughly a 50% load, {{site.data.keyword.IBM_notm}} augments the connectivity to the device.
 
 ### How do you prevent Distributed Denial of Service (DDoS) attacks? What restrictions do you have in place?
 {: faq}
@@ -340,7 +340,7 @@ By enabling global routing, you can connect VPCs located in different [MZRs](/do
 {: faq}
 {: #faq-ecmp}
 
-Transit gateways created after 27 March 2025 have 4-way ECMP enabled by default. If your gateway was created before this date, it may not have ECMP enabled.
+Transit gateways created after 27 March 2025 have 4-way ECMP enabled by default. If your gateway was created before this date, it might not have ECMP enabled.
 
 There is currently no way for customers to verify whether ECMP is enabled on a transit gateway. If you are unsure, or if you need ECMP enabled, you can [open a support case](/docs/support?topic=support-open-case&interface=ui) and IBM Support can confirm the status and enable ECMP for your gateway.
 

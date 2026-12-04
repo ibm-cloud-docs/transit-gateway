@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -16,10 +16,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Service dependency map for IBM Cloud Transit Gateway
+# Understanding service dependencies for {{site.data.keyword.tg_full_notm}}
 {: #service-dependencies}
 
-If a service depends on other {{site.data.keyword.cloud_notm}} services, there can be impacts if any of the dependent services are having issues. The dependency severity indicates the impact to the service when the dependency is down.
+Learn how {{site.data.keyword.tg_full}} depends on other {{site.data.keyword.cloud_notm}} services and how each dependency severity affects the service when a dependency is down.
 {: shortdesc}
 
 Critical

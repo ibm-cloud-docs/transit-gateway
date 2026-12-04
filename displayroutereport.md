@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-20"
+lastupdated: "2026-12-04"
 
 keywords: route report
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Generating a route report
+# Generating a transit gateway route report in {{site.data.keyword.cloud_notm}}
 {: #route-reports}
 
-You can request a report of all routes known to a transit gateway and each of its connections. The report shows Border Gateway Protocol (BGP) information associated with these routes, which connections supply which routes, and overlapping routes.
+Learn how to request a report of all routes known to a transit gateway and its connections, including BGP information and overlapping routes.
 {: shortdesc}
 
 You can retrieve a route report by using the UI, CLI, or API.
@@ -141,7 +141,7 @@ To generate and view a route report with the API, follow these steps:
 
 Conflicting routes can cause errors, which you can see in the **Conflict** column of the **Routes** view.
 
-Conflicting routes are not dropped from routing tables. Any conflicts that you see in the **Conflict** column are presented merely for information, so that you can easily spot potential problems in your routing, and decide how to address them, if at all. Overlapping routes may also be intentional, such as for HA purposes.
+Conflicting routes are not dropped from routing tables. Any conflicts that you see in the **Conflict** column are presented merely for information, so that you can easily spot potential problems in your routing, and decide how to address them, if at all. Overlapping routes might also be intentional, such as for HA purposes.
 {: important}
 
 If there are multiple conflicts, click the link to open a side panel with more information. After you resolve the conflicts, generate a new report.

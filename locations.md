@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-08-14"
+lastupdated: "2026-12-04"
 
 keywords: about, features, overview
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# IBM Cloud Transit Gateway locations
+# {{site.data.keyword.tg_full_notm}} locations and connectivity options
 {: #tg-locations}
 
-{{site.data.keyword.tg_full_notm}} is available in [Multi-Zone Regions (MZR)](#x9774820){: term} worldwide. In addition to MZR-to-MZR connectivity, Transit Gateway can bridge VPC networks to IBM Cloud classic infrastructure in select data centers.
+Learn where {{site.data.keyword.tg_full}} is available in [Multi-Zone Regions (MZR)](#x9774820){: term} worldwide and how it bridges VPC networks to classic infrastructure.
 {: shortdesc}
 
 ## Transit Gateway deployment locations

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting a connection
+# Deleting a transit gateway connection in {{site.data.keyword.cloud_notm}}
 {: #deleting-connections}
 
-You can delete a connection from a transit gateway by using the UI, CLI, API, or Terraform.
+Learn how to delete a connection from a transit gateway by using the {{site.data.keyword.cloud}} console, CLI, API, or Terraform, and detach a network from the gateway.
 {: shortdesc}
 
 
@@ -84,7 +84,7 @@ You can delete a connection with the API.
 After the specified connection is detached, entities still within the transit gateway will no longer be able to communicate directly to it through the IBM Cloud private backbone.
 {: note}
 
-### Example Request
+### Example request
 {: #deleting-connections-api-request-example}
 
 This example request illustrates deleting a connection:
@@ -94,7 +94,7 @@ curl -X DELETE "https://transit.cloud.ibm.com/v1/transit_gateways/$TRANSIT_GATEW
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #example-returned-response}
 
 This example illustrates the returned response when the connection could not be found:

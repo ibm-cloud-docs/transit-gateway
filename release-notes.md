@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: updates, additions, improvements
 
@@ -14,10 +14,11 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes for IBM Cloud Transit Gateway
+# Release notes for {{site.data.keyword.tg_full_notm}}
 {: #transit-gateway-release-notes}
 
-Find out about new and updated features in {{site.data.keyword.tg_full}}.
+Find out about new and updated features in {{site.data.keyword.tg_full}}, including regional VPN gateway connections, redundancy groups, and prefix filtering.
+{: shortdesc}
 
 ## 28 October 2026
 {: #transit-gateway-regional-vpn}

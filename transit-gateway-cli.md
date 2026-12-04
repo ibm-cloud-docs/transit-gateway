@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-04"
 
 keywords: command line interface, commands, CLI
 
@@ -14,10 +14,10 @@ content-type: cli-docs
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Transit Gateway CLI
+# Using the {{site.data.keyword.tg_full_notm}} CLI
 {: #transit-gateway-cli}
 
-The {{site.data.keyword.cloud}} Transit Gateway command line provides an interface into the Transit Gateway service. You can use the CLI to create and manage gateways and connections and list available locations for gateways.
+Learn how to use the {{site.data.keyword.tg_full}} CLI to create and manage transit gateways and connections, and to list available gateway locations.
 {: shortdesc}
 
 ## Before you begin

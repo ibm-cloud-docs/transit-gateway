@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-04"
 
 keywords: vpe for transit gateway, virtual private endpoints for transit gateway, using vpe for vpc with transit gateway, isolation for transit gateway, private network for transit gateway, network isolation in transit gateway, non-public routes for transit gateway, private connection for transit gateway, private connectivity for transit gateway
 
@@ -15,7 +15,7 @@ subcollection: transit-gateway
 # Using virtual private endpoints for VPC to privately connect to {{site.data.keyword.tg_full_notm}}
 {: #vpe-connection}
 
-{{site.data.keyword.cloud}} Virtual Private Endpoints (VPE) for VPC enables you to connect to {{site.data.keyword.tg_full_notm}} from your VPC network by using the IP addresses of your choosing, which is allocated from a subnet within your VPC.
+Use {{site.data.keyword.cloud}} virtual private endpoints (VPE) for VPC to connect privately to {{site.data.keyword.tg_full_notm}} by using IP addresses from a subnet in your VPC.
 {: shortdesc}
 
 VPEs are virtual IP interfaces that are bound to an endpoint gateway created on a per service, or service instance, basis (depending on the service operation model). The endpoint gateway is a virtualized function that scales horizontally, is redundant and highly available, and spans all availability zones of your VPC. Endpoint gateways enable communications from virtual server instances within your VPC and {{site.data.keyword.cloud}} service on the private backbone. VPE for VPC gives you the experience of controlling all the private addressing within your cloud. For more information, see [About virtual private endpoint gateways](/docs/vpc?topic=vpc-about-vpe).

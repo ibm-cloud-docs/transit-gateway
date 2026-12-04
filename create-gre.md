@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-02"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -12,13 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a GRE tunnel connection
+# Configuring GRE tunnel connections for transit gateways
 {: #gre-connection}
 
-You can connect endpoints using a Generic Routing Encapsulation (GRE) tunnel transit gateway connection. This connection allows a transit gateway to connect to overlay networks hosted on classic infrastructure resources.
+Learn how to create a Generic Routing Encapsulation (GRE) tunnel connection so that a transit gateway can reach overlay networks on classic infrastructure.
 {: shortdesc}
 
-This form of GRE tunnel is now deprecated. Use of unbound GRE tunnels is recommended. For more information, see [Creating an unbound GRE tunnel](/docs/transit-gateway?topic=transit-gateway-unbound-gre-connection).
+This form of GRE tunnel is now deprecated. Use unbound GRE tunnels instead. For more information, see [Creating an unbound GRE tunnel](/docs/transit-gateway?topic=transit-gateway-unbound-gre-connection).
 {: deprecated}
 
 Unbound GRE tunnels provide the following benefits:
@@ -117,7 +117,7 @@ ibmcloud tg connection-create-gre $gateway  --name gre-connection --base-connect
 {: #tg-api-adding-gre-connection-transit-gateway}
 {: api}
 
-### Example Request
+### Example request
 {: #add-gre-connection-curl-api-request-example}
 
 This example illustrates requesting a GRE connection:
@@ -143,7 +143,7 @@ The payload for this request is as follows:
 ```
 {: screen}
 
-### Example Response
+### Example response
 {: #add-gre-connection-curl-api-response-example}
 
 This example illustrates the response from creating a GRE tunnel:

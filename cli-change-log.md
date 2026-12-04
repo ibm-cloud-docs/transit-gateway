@@ -2,7 +2,7 @@
 
 copyright:
   years:  2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: change log for transit gateway, updates to transit gateway
 
@@ -15,7 +15,7 @@ subcollection: transit-gateway
 # Transit Gateway CLI change log
 {: #cli-change-log}
 
-In this change log, you can learn about the latest changes, improvements, and updates for {{site.data.keyword.tg_full}}.
+Learn about the latest changes, improvements, and updates to the {{site.data.keyword.tg_full}} CLI plug-in, including new features and command options.
 {: shortdesc}
 
 

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2019, 2024
-lastupdated: "2024-10-10"
+  years: 2019, 2026
+lastupdated: "2026-12-04"
 
 keywords: responsibilities, deploy, provision, requirement, capacity, compliance, regulation
 
@@ -15,8 +15,10 @@ subcollection: transit-gateway
 # Understanding your responsibilities when using {{site.data.keyword.tg_full_notm}}
 {: #tg-responsibilities}
 
-Learn about the management responsibilities and terms and conditions that you have when you use {{site.data.keyword.tg_full}}. For a high-level view of the service types in {{site.data.keyword.Bluemix}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
+Understand your responsibilities, terms, and conditions when you use {{site.data.keyword.tg_full}}, and how responsibilities are shared with {{site.data.keyword.IBM_notm}}.
 {: shortdesc}
+
+For a high-level view of the service types in {{site.data.keyword.Bluemix}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
 
 Review the following sections for the specific responsibilities for you and for {{site.data.keyword.IBM_notm}} when you use {{site.data.keyword.tg_full_notm}}. For the overall terms of use, see [{{site.data.keyword.Bluemix}} Terms and Notices](/docs/overview?topic=overview-terms).
 

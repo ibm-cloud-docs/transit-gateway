@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-30"
+lastupdated: "2026-12-04"
 
 keywords: dynamic route server, BGP, GRE, connection, spoke
 
@@ -12,14 +12,16 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Connecting a dynamic route server (beta)
+# Connecting a dynamic route server to {{site.data.keyword.tg_full_notm}} (beta)
 {: #drs-connection}
 
 [Dynamic Route Server for VPC is a beta feature](/docs/transit-gateway?topic=transit-gateway-transit-gateway-release-notes#transit-gateway-drs) that is available for evaluation and testing purposes to select customers. Access is restricted to allowlisted accounts.
 {: beta}
 
-You can attach a VPC dynamic route server to a transit gateway as a spoke connection. A dynamic route server peers with routers using BGP to dynamically update VPC routing tables. When you connect a dynamic route server to a transit gateway, the transit gateway establishes redundant GRE tunnels to the dynamic route server appliances and runs eBGP sessions over those tunnels. The dynamic route server learns routes from the transit gateway but does not carry data-path traffic.
+Learn how to attach a VPC dynamic route server to a transit gateway as a spoke connection to receive dynamic routing updates through BGP in {{site.data.keyword.cloud}}.
 {: shortdesc}
+
+A dynamic route server peers with routers using BGP to dynamically update VPC routing tables. When you connect a dynamic route server to a transit gateway, the transit gateway establishes redundant GRE tunnels to the dynamic route server appliances and runs eBGP sessions over those tunnels. The dynamic route server learns routes from the transit gateway but does not carry data-path traffic.
 
 ## Before you begin
 {: #drs-connection-prereqs}

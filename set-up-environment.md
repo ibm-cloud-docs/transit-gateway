@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-09-02"
+lastupdated: "2026-12-04"
 keywords: api
 
 subcollection: transit-gateway
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up your API environment
+# Configuring your transit gateway API environment
 {: #set-up-environment}
 
-Before you can use the transit gateway API, you need to setup your environment.
+Learn how to set up your API environment for {{site.data.keyword.tg_full}}, including the general and API prerequisites that you need before you use the API.
 {: shortdesc}
 
 ## General prerequisites

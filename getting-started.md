@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: transit, gateway, ordering, getting, started
 
@@ -12,13 +12,15 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting started with IBM Cloud Transit Gateway
+# Getting started with {{site.data.keyword.tg_full_notm}}
 {: #getting-started}
 {: help}
 {: support}
 
-Use {{site.data.keyword.tg_full}} to interconnect {{site.data.keyword.cloud_notm}} classic and Virtual Private Cloud (VPC) infrastructures worldwide, keeping traffic within the {{site.data.keyword.cloud_notm}} network. With {{site.data.keyword.tg_full_notm}}, organizations can define and control communication between resources on the {{site.data.keyword.cloud_notm}} network, providing dynamic scalability, high availability, and private, in-transit data between {{site.data.keyword.cloud_notm}} data centers. Transit gateways are commonly implemented to support hybrid workloads, frequent data transfers, private workloads, or to ease administration of the {{site.data.keyword.cloud_notm}} environment.
+Use {{site.data.keyword.tg_full}} to interconnect {{site.data.keyword.cloud_notm}} classic and VPC infrastructures worldwide and keep traffic within the {{site.data.keyword.cloud_notm}} network.
 {: shortdesc}
+
+With {{site.data.keyword.tg_full_notm}}, organizations can define and control communication between resources on the {{site.data.keyword.cloud_notm}} network, providing dynamic scalability, high availability, and private, in-transit data between {{site.data.keyword.cloud_notm}} data centers. Transit gateways are commonly implemented to support hybrid workloads, frequent data transfers, private workloads, or to ease administration of the {{site.data.keyword.cloud_notm}} environment.
 
 With {{site.data.keyword.tg_full_notm}}, you can connect:
 

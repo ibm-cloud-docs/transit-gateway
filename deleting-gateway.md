@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-15"
+lastupdated: "2026-12-04"
 
 keywords: deleting, delete
 
@@ -12,12 +12,12 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting a transit gateway
+# Deleting an {{site.data.keyword.cloud_notm}} transit gateway and its connections
 {: #delete-gateway}
 {: help}
 {: support}
 
-You can delete a transit gateway and its connections by using the UI, CLI, API, or Terraform.
+Learn how to delete a transit gateway and remove all of its connections from your {{site.data.keyword.cloud}} account by using the UI, CLI, API, or Terraform.
 {: shortdesc}
 
 ## Deleting a transit gateway in the UI
@@ -80,7 +80,7 @@ To delete a transit gateway with the API, follow these steps:
 1. Remove all connections from the transit gateway.
 1. Request the deletion of the gateway with the API.
 
-### Example Request
+### Example request
 {: #delete-gateway-api-request-example}
 
 This example illustrates a transit gateway deletion request:
@@ -90,7 +90,7 @@ curl -X DELETE "https://transit.cloud.ibm.com/v1/transit_gateways/$TRANSIT_GATEW
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #delete-gateway-api-response-example}
 
 This example illustrates that the transit gateway could not be found, leading to a Status 404 response:

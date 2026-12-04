@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023
-lastupdated: "2023-02-23"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: verifying, connection, connectivity
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# How do I verify and deal with connectivity issues on my transit gateways?
+# Troubleshooting transit gateway connectivity issues on {{site.data.keyword.cloud_notm}}
 {: #troubleshooting-connectivity}
 
-Several issues exist that can cause problems when attempting to communicate between resources that are connected to your {{site.data.keyword.tg_full}}.
+Learn how to identify and resolve connectivity problems between resources that are connected to your {{site.data.keyword.tg_full}}, including common checks.
 {: shortdesc}
 
 You might receive error messages that state that you need to check whether the resource that you are requesting to access exists, and to review your network topology.

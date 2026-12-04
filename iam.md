@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-15"
+lastupdated: "2026-12-04"
 
 keywords: iam, permissions
 
@@ -12,11 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Using IAM permissions with IBM Cloud Transit Gateway
+# Managing IAM permissions for {{site.data.keyword.tg_full_notm}}
 {: #iam}
 
-{{site.data.keyword.tg_full}} uses the IBM Cloud Identity and Access Management (IAM) platform access roles to manage access to the service's resources. IAM access roles allow account administrators to assign different levels of permission for using the service. The following tables provide the list of actions that you can take against the {{site.data.keyword.tg_full_notm}} service and its resources depending on a user assigned roles.
+Learn how to use {{site.data.keyword.cloud}} Identity and Access Management (IAM) to manage access to {{site.data.keyword.tg_full_notm}} and assign different permission levels.
 {: shortdesc}
+
+The following tables provide the list of actions that you can take against the {{site.data.keyword.tg_full_notm}} service and its resources depending on the roles that are assigned to a user.
 
  When using redundancy groups, access permissions apply to individual transit gateways. Actions that affect a redundancy group (such as renaming the group) require appropriate permissions on all transit gateways in the group.
 
