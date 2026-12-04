@@ -11,15 +11,18 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Preparing for Transit Gateway changes to advertised service network routes
+# Preparing for {{site.data.keyword.tg_full_notm}} changes to advertised routes
 {: #notification-dl-tgw}
+
+Learn about the changes to {{site.data.keyword.tg_full}} advertised service network routes and how to prepare for the updates to Direct Link connections.
+{: shortdesc}
 
 ## What changed?
 {: #hcr-what-changed}
 
-Starting 1 May 2024, IBM Cloud Transit Gateway enabled a new feature. `10.0.0.0/14`, `10.198.0.0/15`, and `10.200.0.0/14` routes are now announced from a direct link over IBM Cloud Transit Gateway. Additionally, Transit Gateway prevents these routes from making it into classic connections. Only non-classic connections on a transit gateway can use these routes from an on-prem network.
+Starting 1 May 2024, IBM Cloud Transit Gateway enabled a new feature. `10.0.0.0/14`, `10.198.0.0/15`, and `10.200.0.0/14` routes are now announced from a direct link over IBM Cloud Transit Gateway. Additionally, Transit Gateway prevents these routes from making it into classic connections. Only non-classic connections on a transit gateway can use these routes from an on-premises network.
 
-## Why did we make this change?
+## Why was this change made?
 {: #why-make-this-change}
 
 A direct link must be in transit mode so that it can only connect to transit gateways. When in transit mode, a direct link will not advertise these routes to protect classic networks that might be on a transit gateway that it is connected to. These changes are being made to allow other non-classic connections (for example, VPC or Power Edge Router) on the transit gateway to access these on-prem routes.

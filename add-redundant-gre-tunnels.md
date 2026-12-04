@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-02"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding and removing redundant GRE tunnels
+# Adding or removing redundant GRE tunnels on a transit gateway
 {: #add-remove-redundant-gre-tunnels}
 
-You can add or remove tunnels attached to GRE redundant connections. Keep in mind that a minimum of two GRE tunnels are required.
+Learn how to add or remove tunnels on a redundant GRE connection for a transit gateway in {{site.data.keyword.cloud}}. Each connection requires at least two tunnels.
 {: shortdesc}
 
 ## Before you begin
@@ -179,7 +179,7 @@ Where:
 
 You can add a tunnel to an existing redundant GRE with the API.
 
-### Example Request
+### Example request
 {: #add-tunnel-redundant-gre-api-request-example}
 
 ```sh
@@ -197,7 +197,7 @@ curl -H "Content-Type: application/json" -X POST https://$TS_ENDPOINT/v1/transit
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #add-tunnel-redundant-gre-api-response-example}
 
 ```json

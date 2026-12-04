@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-02"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -15,8 +15,10 @@ subcollection: transit-gateway
 # Approving and rejecting cross-account redundant GRE requests
 {: #approve-reject-redundant-gre-tunnels}
 
-As the network owner, you can approve or reject a cross-account connection request. However, keep in mind that for redundant GRE requests, approval or rejection is done at the redundant GRE level. You can't approve or reject individual redundant GRE tunnels. Supply the redundant GRE ID as the connection ID.
+Learn how a network owner approves or rejects cross-account redundant GRE connection requests in {{site.data.keyword.cloud}} by using the UI, CLI, API, or Terraform.
 {: shortdesc}
+
+You can't approve or reject individual redundant GRE tunnels. Supply the redundant GRE ID as the connection ID.
 
 ## Approving cross-account redundant GRE requests in the UI
 {: #tg-ui-approve-reject-redundant-gre-tunnels}
@@ -101,7 +103,7 @@ Where:
 A network owner can approve a redundant GRE request across accounts.
 {: shortdesc}
 
-### Example Request
+### Example request
 {: #example-request-approve-cross-account-request-api1}
 {: api}
 
@@ -120,7 +122,7 @@ For more information, see [Performs actions on a connection for a Transit Gatewa
 A network owner can reject a redundant GRE request across accounts.
 {: shortdesc}
 
-### Example Request
+### Example request
 {: #example-request-approve-cross-account-request-api}
 {: api}
 

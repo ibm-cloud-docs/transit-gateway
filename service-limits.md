@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: service limits, quotas, connections, prefixes, GRE tunnels, transit gateway
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Quotas and service limits
+# Understanding {{site.data.keyword.tg_full_notm}} quotas and service limits
 {: #service-limits}
 
-{{site.data.keyword.tg_full_notm}} enforces quotas and service limits on the resources that you can create. These limits are set per account or per gateway and represent the maximum values supported in the current release.
+{{site.data.keyword.tg_full}} enforces quotas and service limits per account or per gateway. Learn the maximum values that the current release supports.
 {: shortdesc}
 
 | Service limit |  Default |

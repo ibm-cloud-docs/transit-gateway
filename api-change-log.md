@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: transit gateway api change log
 
@@ -17,7 +17,7 @@ content-type: release-note
 # Transit Gateway API change log
 {: #tg-api-changelog}
 
-Check back regularly to see what's new with {{site.data.keyword.cloud}} Transit Gateway API.
+Stay up to date with the latest changes and enhancements to the {{site.data.keyword.tg_full}} API, including new features, updates, and improvements.
 {: shortdesc}
 
 
@@ -79,7 +79,7 @@ Redundant Generic Routing Encapsulation (GRE)
 Transit Gateway connections list supports pagination
 :    To improve performance and reliability, the operation to [retrieve all connections for a transit gateway](/docs/apis/transit-gateway#list-transit-gateway-connections) has been enhanced to support pagination. With pagination, if you have more connections than the requested `limit` (default: 50, maximum 500) only the number of connections within the size limit are returned, sorted by date with the oldest first.
 
-   While the default `limit` value allows your existing clients to retrieve the entire list of connections with one request, the default `limit` value is expected to be lowered in a future release. Additionally, we expect the number of transit gateway connections will continue to increase. Therefore, to ensure your clients continue to be aware of all connections, you must upgrade your clients to follow our [pagination guidance](/docs/apis/transit-gateway#api-pagination). To test that your clients have been upgraded correctly, specify a `limit` value of `1`. For more information, see [Retrieves all connections](/docs/apis/transit-gateway?code=go#list-connections).
+   While the default `limit` value allows your existing clients to retrieve the entire list of connections with one request, the default `limit` value is expected to be lowered in a future release. Additionally, the number of transit gateway connections is expected to continue to increase. Therefore, to ensure your clients continue to be aware of all connections, you must upgrade your clients to follow the [pagination guidance](/docs/apis/transit-gateway#api-pagination). To test that your clients have been upgraded correctly, specify a `limit` value of `1`. For more information, see [Retrieves all connections](/docs/apis/transit-gateway?code=go#list-connections).
 
    The SDK automatically handles pagination. No action is necessary.
    {: note}

@@ -2,7 +2,7 @@
 
 copyright:
   years:  2023, 2026
-lastupdated: "2026-08-07"
+lastupdated: "2026-12-04"
 
 keywords: CBR, context-based restrictions
 
@@ -12,11 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Protecting resources with context-based restrictions
+# Protecting {{site.data.keyword.tg_full_notm}} resources with context-based restrictions
 {: #cbr}
 
-Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to Transit Gateway resources can be controlled with context-based restrictions and identity and access management policies.
+Learn how to protect {{site.data.keyword.tg_full}} resources by using context-based restrictions with IAM policies to add an extra layer of access control.
 {: shortdesc}
+
+Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud_notm}} resources based on the context of access requests.
 
 These restrictions work with traditional IAM policies, which are based on identity, to provide an extra layer of protection. Unlike IAM policies, context-based restrictions don't assign access. Context-based restrictions check that an access request comes from an allowed context that you configure. Since both IAM access and context-based restrictions enforce access, context-based restrictions offer protection even in the face of compromised or mismanaged credentials. For more information, see [What are context-based restrictions](/docs/iam?topic=iam-context-restrictions-whatis).
 
@@ -60,21 +62,21 @@ The following example CLI commands create a context-based restriction rule for T
 * Create a disabled rule against all gateway instances in your transit service:
 
    ```sh
-   ibmcloud cbr rule-create --description transit-rule1 --service-name transit --resource-type gateway --zone-id=<zone_id> --enforcement-mode disabled
+   ibmcloud cbr rule-create --description transit-rule1 --service-name transit --resource-type gateway --zone-id <zone_id> --enforcement-mode disabled
    ```
    {: pre}
 
 * Create a disabled rule against all gateway instances in ResourceGroup `x` in your transit service:
 
    ```sh
-   ibmcloud cbr rule-create --description transit-rule2 --service-name transit --resource-type gateway --resource-attributes "resourceGroupId=<rg_x_id>" --zone-id=<zone_id> --enforcement-mode disabled
+   ibmcloud cbr rule-create --description transit-rule2 --service-name transit --resource-type gateway --resource-attributes "resourceGroupId=<rg_x_id>" --zone-id <zone_id> --enforcement-mode disabled
    ```
    {: pre}
 
 * Create an enabled rule against the gateway instance with an ID of `y` in ResourceGroup `x` in your transit service:
 
    ```sh
-   ibmcloud cbr rule-create --description transit-rule3 --service-name transit --resource-type gateway --resource-attributes "resource=<id_y>,resourceGroupId=<rg_x_id>" --zone-id=<zone_id> --enforcement-mode disabled
+   ibmcloud cbr rule-create --description transit-rule3 --service-name transit --resource-type gateway --resource-attributes "resource=<id_y>,resourceGroupId=<rg_x_id>" --zone-id <zone_id> --enforcement-mode disabled
    ```
    {: pre}
 

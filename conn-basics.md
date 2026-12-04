@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-08-05"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Connectivity issue basics
+# Troubleshooting basic transit gateway connectivity issues
 {: #connectivity-basics}
 
-There are several simple issues that might be causing your connectivity issues. Verify the following tasks to eliminate them as problems.
+Resolve common connectivity issues with {{site.data.keyword.tg_full}} and VPCs by checking permissions, locations, security groups, and access control lists.
 {: shortdesc}
 
 ## Checking your permissions
@@ -36,7 +36,7 @@ If you are not able to establish connectivity between networks interconnected by
 
 [Security groups](/docs/vpc?topic=vpc-using-security-groups#using-security-groups) exist at the virtual server instance level. Ensure that you allow the protocol you are using to egress from the originator and ingress at the target.
 
-## Working with Access Control Lists
+## Working with access control lists
 {: #acls}
 
 Network Access Control Lists [ACLs](/docs/vpc?topic=vpc-using-acls#using-acls) are applied at the VPC level. By default, they allow all inbound and outbound traffic. Check if you have changed this default.

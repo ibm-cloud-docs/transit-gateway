@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-04"
 
 keywords: help, tips, connections, provision
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Planning for IBM Cloud Transit Gateway
+# Planning your {{site.data.keyword.tg_full_notm}} deployment
 {: #helpful-tips}
 
-Make sure that you review the following considerations before ordering your {{site.data.keyword.tg_full}}. For information about resource quotas and default limits, see [Quotas and service limits](/docs/transit-gateway?topic=transit-gateway-service-limits).
+Review key considerations and best practices before you order {{site.data.keyword.tg_full}}. For quotas and default limits, see [Quotas and service limits](/docs/transit-gateway?topic=transit-gateway-service-limits).
 {: shortdesc}
 
 ## General considerations
@@ -31,7 +31,7 @@ All prefixes of a VPC and all subnets of a classic network will connect to the t
 * You can connect a VPC, Direct Link, or classic infrastructure to multiple local gateways and a single global gateway.
 * Transit gateways and their connections can take several minutes after provisioning before they are available.
 * Be descriptive when naming your transit gateway connections. When connecting to resources across accounts, you must specify a connection name. When connecting to resources in the same account as the transit gateway, the VPC name or the word 'classic' is the default selection and can be modified.
-* {{site.data.keyword.tg_full_notm}} is a multi-tenant application, where a single instance of the software, and its supporting infrastructure, serves multiple customers. As a result, monitoring your bandwidth use is important. If you use too much bandwidth, your transit gateway instance may be suspended. If you suspect this is the case, check the transit gateway instance connection status to see if it is in a `Suspended` state. If so, [contact support](/docs/transit-gateway?topic=transit-gateway-getting-help-and-support) to reinstate it.
+* {{site.data.keyword.tg_full_notm}} is a multi-tenant application, where a single instance of the software, and its supporting infrastructure, serves multiple customers. As a result, monitoring your bandwidth use is important. If you use too much bandwidth, your transit gateway instance might be suspended. If you suspect this is the case, check the transit gateway instance connection status to see if it is in a `Suspended` state. If so, [contact support](/docs/transit-gateway?topic=transit-gateway-getting-help-and-support) to reinstate it.
 * The following ASNs are blocked on Transit Gateway Generic Routing Encapsulation (GRE) and Direct Link connections. Avoid using these ASNs on appliances so that they are not included on the advertised routes in the AS path. Having these ASNs included prevent networks from working properly.
 
     `0`, `13884`, `36351`, `64512`, `64513`, `65100`, `65200-65234`, `65402-65433`, `65500`, `65516`, `65519`, `65521`, `65531` and `4201065000-4201065999`
@@ -52,7 +52,7 @@ All prefixes of a VPC and all subnets of a classic network will connect to the t
 
    ![Global routing](/images/2-aboutLocalAndGlobalRoutingExample.png "Local and Global routing"){: caption="Combining local and global routing example" caption-side="bottom"}
 
-   Regardless of the routing type specified, {{site.data.keyword.tg_full_notm}} can connect to classic infrastructure networks located in any MZR. To achieve this, simply add the classic connection to your transit gateway.
+   Regardless of the routing type specified, {{site.data.keyword.tg_full_notm}} can connect to classic infrastructure networks located in any MZR. To achieve this, add the classic connection to your transit gateway.
    {: important}
 
 * You can edit a gateway's routing type after it is provisioned. However, to change the routing type from **Global** to **Local**, you must first remove any global connections (that is, connections to resources that are not in the same location as the gateway). Note that connections to the IBM Cloud classic infrastructure are always considered Local.
@@ -62,12 +62,12 @@ All prefixes of a VPC and all subnets of a classic network will connect to the t
 ## Pricing considerations
 {: #pricing-considerations}
 
-The [IBM Cloud cost estimator](https://cloud.ibm.com/estimator), located on the Transit Gateway provisioning page, can't interpret network connection types. To get a reliable cost estimate, input the estimated number of transit gateways and connections. Keep in mind that if you create a redundant GRE, each tunnel is an individual connection that counts against your [connection limit](/docs/transit-gateway?topic=transit-gateway-service-limits).
+The [IBM Cloud cost estimator](https://cloud.ibm.com/estimator){: external}, located on the Transit Gateway provisioning page, can't interpret network connection types. To get a reliable cost estimate, input the estimated number of transit gateways and connections. Keep in mind that if you create a redundant GRE, each tunnel is an individual connection that counts against your [connection limit](/docs/transit-gateway?topic=transit-gateway-service-limits).
 
 ## ECMP considerations
 {: #ecmp-considerations}
 
-* When planning for ECMP (Equal-Cost Multi-Path), keep in mind that throughput does not scale linearly with the number of direct links. For example, if you connect two 10 GB direct links to an ECMP-capable transit gateway, you do not get 20 GB throughput; you see more than 10 GB, but less than 20 GB. This is because ECMP works on a per-stream or per-source basis, meaning if traffic comes from a single endpoint, it likely favors one link, not both. To achieve more balanced throughput, it is recommended to drive traffic from multiple sources, as this distributes the load more evenly across the available direct links.
+* When planning for ECMP (Equal-Cost Multi-Path), keep in mind that throughput does not scale linearly with the number of direct links. For example, if you connect two 10 GB direct links to an ECMP-capable transit gateway, you do not get 20 GB throughput; you see more than 10 GB, but less than 20 GB. This is because ECMP works on a per-stream or per-source basis, meaning if traffic comes from a single endpoint, it likely favors one link, not both. To achieve more balanced throughput, drive traffic from multiple sources, because this distributes the load more evenly across the available direct links.
 * Limitation: ECMP doesn't work for direct links on a single router. Instead, it is supported across multiple routers with direct links, as long as those routers are advertising the same prefix.
 * Known restriction: Transit gateways created after 27 March 2025 support 4-way ECMP by default. If your transit gateway was created before this date, you can [open a support case](/docs/support?topic=support-open-case&interface=ui) to request ECMP enablement.
 
@@ -194,12 +194,12 @@ There is a strict ordering dependency between a dynamic route server connection 
 * **Create order:** The VPC that hosts the dynamic route server must be attached to the transit gateway before the dynamic route server connection can be created.
 * **Delete order:** The dynamic route server connection must be fully deleted before the VPC/Transit Gateway connection can be deleted. Attempting to delete the VPC connection while the dynamic route server connection still exists will fail.
 
-In a cross-account scenario, the network owner (who owns the VPC/Transit Gateway connection) and the gateway owner (who manages the transit gateway) may be in different accounts:
+In a cross-account scenario, the network owner (who owns the VPC/Transit Gateway connection) and the gateway owner (who manages the transit gateway) can be in different accounts:
 
 * If the network owner deletes the cross-account dynamic route server connection from their side, the gateway owner sees the connection in a `Detached` state—it is not fully removed from the gateway owner's account.
 * While the dynamic route server connection remains in `Detached` state, the underlying relationship still exists. The network owner is therefore unable to delete the VPC/Transit Gateway connection.
 * The network owner must coordinate with the gateway owner to fully delete the dynamic route server connection from the gateway owner's side.
-* Once the dynamic route server connection is fully deleted on both sides, the network owner can proceed with deleting the VPC/Transit Gateway connection.
+* After the dynamic route server connection is fully deleted on both sides, the network owner can proceed with deleting the VPC/Transit Gateway connection.
 
 For more information about the `Detached` state in cross-account connections, see [Adding cross-account connections](/docs/transit-gateway?topic=transit-gateway-adding-cross-account-connections&interface=ui). For steps to resolve a blocked deletion, see [Why can't I delete my VPC connection after removing a dynamic route server connection?](/docs/transit-gateway?topic=transit-gateway-troubleshoot-drs-vpc-deletion).
 
@@ -214,7 +214,7 @@ Review the following considerations for your particular GRE connection.
 {: #gre-general-considerations}
 
 * When configuring a GRE tunnel, you must specify an availability zone in which to create the tunnel. Because of this, if for some reason that zone becomes unavailable, any network connected through a GRE tunnel on that zone is unreachable. To configure a highly available GRE tunnel, you must create a GRE tunnel in multiple zones, connecting the same endpoints.
-* GRE connections require the use of a BGP service between GRE tunnel IP addresses. The transit gateway configures a BGP service on the tunnel connection, before connecting to the other tunnel endpoint. Then, once the BGP protocol exchanges routes between the connected endpoint and the transit gateway, the GRE tunnel becomes the data path for the routed traffic.
+* GRE connections require the use of a BGP service between GRE tunnel IP addresses. The transit gateway configures a BGP service on the tunnel connection, before connecting to the other tunnel endpoint. Then, after the BGP protocol exchanges routes between the connected endpoint and the transit gateway, the GRE tunnel becomes the data path for the routed traffic.
 * GRE tunnel routes are learned directly on BGP sessions established over the tunnel. For this reason, prefix filtering is not enabled for these connections.
 * The number of GRE tunnels connected to a transit gateway is quota limited. The default quota is 12.
 * If you are using equal-cost paths between GRE and Direct Link (the same path length), the Direct Link is preferred instead of load balancing between the GRE and Direct Link.
@@ -314,7 +314,7 @@ When planning global routing deployments, you can use redundancy groups to impro
 * A redundancy group can contain only one transit gateway per region.
 * Transit gateways cannot be reassigned to a different redundancy group after they are created.
 * Adding connections to a redundant global transit gateway does not automatically add the connection to the other transit gateways in the redundancy group. You must add connections to the other transit gateways to achieve redundancy within the redundancy group and avoid asymmetric routing behavior.
-* Configure the same prefix filters on matching connections across all transit gateways in the redundancy group. If prefix filters differ between gateways, traffic that fails over to another gateway in the group may be subject to different route advertisements, which can cause unexpected routing behavior.
+* Configure the same prefix filters on matching connections across all transit gateways in the redundancy group. If prefix filters differ between gateways, traffic that fails over to another gateway in the group might be subject to different route advertisements, which can cause unexpected routing behavior.
 * Keep configuration settings consistent across gateways to ensure predictable routing behavior.
 * Verify routing behavior after configuration to confirm that traffic flows as expected between connected networks.
 * Traffic typically prefers transit gateways in the same region when available, but actual routing depends on network path selection.

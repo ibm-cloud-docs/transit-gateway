@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-02"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating an unbound GRE tunnel
+# Configuring unbound GRE tunnels for transit gateways in {{site.data.keyword.cloud_notm}}
 {: #unbound-gre-connection}
 
-You can use an unbound Generic Routing Encapsulation (GRE) tunnel transit gateway connection to connect endpoints. This connection allows a transit gateway to connect to overlay networks hosted on classic infrastructure resources.
+Learn how to create an unbound Generic Routing Encapsulation (GRE) tunnel connection to connect endpoints and overlay networks on classic infrastructure.
 {: shortdesc}
 
 ## Before you begin
@@ -165,7 +165,7 @@ ibmcloud tg connection-create-gre $gateway  --network-type unbound_gre_tunnel --
 {: #tg-api-adding-unbound-gre-connection-transit-gateway}
 {: api}
 
-### Example Request
+### Example request
 {: #add-unbound-gre-connection-curl-api-request-example}
 
 This example illustrates requesting a GRE connection:
@@ -194,7 +194,7 @@ The payload for this request is as follows:
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #add-unbound-gre-connection-curl-api-response-example}
 
 This example illustrates the response from creating an unbound GRE tunnel:

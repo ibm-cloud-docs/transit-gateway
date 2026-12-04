@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2020, 2025
-lastupdated: "2025-07-28"
+  years: 2020, 2026
+lastupdated: "2026-12-04"
 
 keywords: activity tracker, event, security
 
@@ -15,7 +15,7 @@ subcollection: transit-gateway
 # Activity tracking events for {{site.data.keyword.tg_full_notm}}
 {: #at_events}
 
-{{site.data.keyword.cloud_notm}} services, such as {{site.data.keyword.tg_full_notm}}, generate activity tracking events.
+Learn about the activity tracking events that {{site.data.keyword.tg_full}} generates and how to view and manage them by using {{site.data.keyword.atracker_full_notm}}.
 {: shortdesc}
 
 Activity tracking events report on activities that change the state of a service in {{site.data.keyword.cloud_notm}}. You can use the events to investigate abnormal activity and critical actions and to comply with regulatory audit requirements.

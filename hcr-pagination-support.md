@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 keywords:
 
 subcollection: transit-gateway
@@ -11,8 +11,11 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Preparing for connection lists pagination support
+# Preparing for {{site.data.keyword.tg_full_notm}} connection list pagination
 {: #notification-tgw-pagination-support-connections-lists}
+
+Learn how to prepare for pagination support in {{site.data.keyword.tg_full}} connection lists, including the required CLI and Terraform provider versions.
+{: shortdesc}
 
 **CLI supported version:** v0.8.13 ([Upgrade your CLI version](/docs/cli?topic=cli-ibmcloud_commands_settings#ibmcloud_plugin_update))
 
@@ -23,7 +26,7 @@ subcollection: transit-gateway
 
 Starting 20 May 2024, the IBM Cloud Transit Gateway connections list will begin supporting pagination. Currently, the entire list of connections is returned using the REST API and CLI. With pagination, if you have more connections than the requested `limit` (default: API 50/CLI 100, maximum 500) only the number of connections within the size limit are returned, sorted by date with the oldest first.
 
-## Why are we making this change?
+## Why is this change needed?
 {: #why-making-change}
 
 The purpose of this change is to improve performance and reliability.
@@ -41,7 +44,7 @@ The SDK automatically handles pagination.
 
 Upgrade your CLI and Terraform versions and update your tooling that uses REST API to handle the pagination.
 
-While the default `limit` value allows your existing clients to retrieve the entire list of connections with one request, the default `limit` value is expected to be lowered in a future release. Additionally, we expect the number of transit gateway connections will continue to increase. Therefore, to ensure your clients continue to be aware of all connections, you must upgrade your clients to follow our [pagination guidance](/docs/apis/transit-gateway#api-pagination).
+While the default `limit` value allows your existing clients to retrieve the entire list of connections with one request, the default `limit` value is expected to be lowered in a future release. Additionally, the number of transit gateway connections is expected to continue to increase. Therefore, to ensure your clients continue to be aware of all connections, you must upgrade your clients to follow the [pagination guidance](/docs/apis/transit-gateway#api-pagination).
 
 ## How do you set this optional `limit` value?
 {: #set-limit-parameter}

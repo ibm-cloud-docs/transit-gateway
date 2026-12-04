@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: features, overview
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding a connection
+# Adding a transit gateway connection with UI, CLI, API, or Terraform
 {: #adding-connections}
 
-You can add a connection to a transit gateway by using the UI, CLI, API, and Terraform.
+Learn how to add a connection to a transit gateway by using the {{site.data.keyword.cloud}} console, CLI, API, or Terraform to connect VPCs and classic infrastructure.
 {: shortdesc}
 
  When using redundancy groups, connections must be created on each transit gateway in the group. Connections are not automatically shared between gateways.

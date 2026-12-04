@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -15,7 +15,7 @@ subcollection: transit-gateway
 # Getting help and support for {{site.data.keyword.tg_short}}
 {: #getting-help-and-support}
 
-If you experience an issue or have questions when using {{site.data.keyword.tg_full}}, you can use the following resources before you open a support case.
+Get help with {{site.data.keyword.tg_full}} issues by using troubleshooting resources, FAQs, and support case guidelines before you open a support case.
 {: shortdesc}
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.

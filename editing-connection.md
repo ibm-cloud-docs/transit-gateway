@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -12,10 +12,10 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Editing a connection
+# Editing a transit gateway connection in {{site.data.keyword.cloud_notm}}
 {: #editing-connections}
 
-You can edit a connection on a transit gateway by using the UI, CLI, API, or Terraform.
+Learn how to edit a connection on a transit gateway by using the {{site.data.keyword.cloud}} console, CLI, API, or Terraform to change its name and other settings.
 {: shortdesc}
 
 ## Editing a connection in the UI
@@ -79,7 +79,7 @@ ibmcloud tg cu $gateway $connection --name MyConn2
 
 You can update the name of a connection for a transit gateway with the API.
 
-### Example Request
+### Example request
 {: #editing-connections-api-request-example}
 
 This example illustrates editing the name of a transit gateway connection:
@@ -92,7 +92,7 @@ curl -H "Content-Type: application/json" -X PATCH https://$TS_ENDPOINT/v1/transi
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #editing-connections-api-response-example}
 
 The following response indicates that the connection was updated successfully:

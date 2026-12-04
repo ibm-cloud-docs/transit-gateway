@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: connecting, region, order
 
@@ -12,19 +12,19 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a transit gateway
+# Creating a transit gateway to connect VPCs and classic networks
 {: #ordering-transit-gateway}
 {: help}
 {: support}
 
-To order IBM Cloud Transit Gateway, you must determine the location connecting to IBM Cloud, complete the required configuration information, and then submit your order.
+Learn how to create a transit gateway in {{site.data.keyword.cloud}} to connect your VPCs and classic resources by choosing a location and submitting your order.
+{: shortdesc}
 
 ## Creating a transit gateway in the UI
 {: #tg-ui-creating-transit-gateway}
 {: ui}
 
 To get started using {{site.data.keyword.tg_full_notm}}, follow these steps:
-{: shortdesc}
 
 1. Review requirements and configuration considerations in [Planning for Transit Gateway](/docs/transit-gateway?topic=transit-gateway-helpful-tips).
 1. If you are already logged in to your IBM Cloud account, [open the Transit Gateway provisioning page](/interconnectivity/transit).
@@ -85,15 +85,15 @@ To get started using {{site.data.keyword.tg_full_notm}}, follow these steps:
 
    1. Optionally, expand the Prefix filtering section to show the **Permit prefixes** toggle where you can create prefix filters. Prefix filtering allows you to set an ordered list of filters that determine the routes your transit gateway should accept or deny.
 
-         Make sure to review [Prefix filtering considerations](/docs/transit-gateway?topic=transit-gateway-helpful-tips&interface=ui#prefix-filtering-considerations) before creating prefix filters. Also, note that the default filter applies to all prefixes except those that you create.
+      Make sure to review [Prefix filtering considerations](/docs/transit-gateway?topic=transit-gateway-helpful-tips&interface=ui#prefix-filtering-considerations) before creating prefix filters. Also, note that the default filter applies to all prefixes except those that you create.
       {: attention}
-
+      
       To create a prefix filter, click **Create prefix filter**, then complete the following information:
 
       1. Select an action type: **Permit** or **Deny**.
-      1. Enter the network prefix along with its subnet mask (for example, `10.0.0.0/16`).
-      1. Optionally, enter values for whether the network should be greater than or equal to the subnet mask you chose.
-      1. Click **Save** to add the prefix filter.
+      2. Enter the network prefix along with its subnet mask (for example, `10.0.0.0/16`).
+      3. Optionally, enter values for whether the network should be greater than or equal to the subnet mask you chose.
+      4. Click **Save** to add the prefix filter.
 
       Connections are denied or permitted based on the order of the filters in the list. Edit the prefix filter list to adjust the order in which prefixes are processed.
       {: tip}
@@ -104,19 +104,18 @@ To get started using {{site.data.keyword.tg_full_notm}}, follow these steps:
 
          * For **{{site.data.keyword.powerSys_notm}}**, select a location for the {{site.data.keyword.powerSys_notm}} workspace. Then, select from the list of  {{site.data.keyword.powerSys_notm}} workspaces that are enabled for Transit Gateway. Keep in mind that not all {{site.data.keyword.powerSys_notm}} workspaces show in this menu.
          * For **VPN gateway**, first select the region where your VPN gateway is deployed. Then, select from the available VPN gateways that support dynamic routing.
+         
+         You must specify a custom CIDR block for the connection. The CIDR defines the IP range used to allocate addresses on the redundant GRE tunnels and must use [RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918){: external} private address space, be at least a `/27` subnet, and must not overlap with other connection CIDRs on the transit gateway.
 
-            You must specify a custom CIDR block for the connection. The CIDR defines the IP range used to allocate addresses on the redundant GRE tunnels and must use [RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918){: external} private address space, be at least a `/27` subnet, and must not overlap with other connection CIDRs on the transit gateway.
-
-            For planning considerations about VPN gateway connections, including zone behavior and regional VPN gateways, see [VPN gateway connection considerations](/docs/transit-gateway?topic=transit-gateway-helpful-tips#vpn-connection-considerations).
-            {: attention}
+         For planning considerations about VPN gateway connections, including zone behavior and regional VPN gateways, see [VPN gateway connection considerations](/docs/transit-gateway?topic=transit-gateway-helpful-tips#vpn-connection-considerations).
+         {: attention}
 
       * **Request connection to a network in another account** - Enter either the IBM Cloud ID or Cloud Resource Name (CRN) of the account that manages the network where you want to connect. Then, complete any remaining information. All resources connected to that transit gateway will be accessible from the other network. For more information, including how to obtain the Cloud ID or CRN, see [Adding a cross-account connection](/docs/transit-gateway?topic=transit-gateway-adding-cross-account-connections&interface=ui).
 
          * IBM Cloud ID - Required by **Classic infrastructure** and **Unbound GRE tunnel**.
          * CRN - Required by all other connections.
 
-         To find out if your Power Systems Virtual Server workspace is set up correctly, go to the Power Systems Virtual Server UI and check the navigation for a Cloud connections page. If there isn't a Cloud connections page, the workspace leverages Transit Gateway. Otherwise, you must configure virtual connections with Cloud connections on the Power Systems Virtual Server.
-         {: important}
+         To find out if your Power Systems Virtual Server workspace is set up correctly, go to the Power Systems Virtual Server UI and check the navigation for a Cloud connections page. If there isn't a Cloud connections page, the workspace leverages Transit Gateway. Otherwise, you must configure virtual connections with Cloud connections on            {: important}
 
 1. Click **Create** to complete your order.
 

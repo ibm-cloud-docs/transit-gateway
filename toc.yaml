@@ -15,10 +15,14 @@ toc:
       id: learn
       topics:
       - getting-started.md
-      - about.md
-      - helpful-tips.md
-      - tg-patterns.md
-      - service-limits.md
+      - topic: about.md
+        navtitle: About Transit Gateway
+      - topic: helpful-tips.md
+        navtitle: Planning for Transit Gateway
+      - topic: tg-patterns.md
+        navtitle: Interconnectivity patterns
+      - topic: service-limits.md
+        navtitle: Quotas and service limits
       - topicgroup:
           label: Related links
           topics:
@@ -34,49 +38,76 @@ toc:
   - navgroup:
       id: howto
       topics:
-      - connecting-vpcs.md
-      - create-unbound-gre.md
-      - create-redundant-gre.md
-      - iam.md
+      - topic: connecting-vpcs.md
+        navtitle: Creating a transit gateway
+      - topic: create-unbound-gre.md
+        navtitle: Creating an unbound GRE tunnel
+      - topic: create-redundant-gre.md
+        navtitle: Creating a redundant GRE
+      - topic: iam.md
+        navtitle: Using IAM permissions
       - topicgroup:
           label: Managing transit gateways
           topics:
-          - adding-gateway.md
-          - adding-ca.md
-          - conn-vpn-regional.md
-          - conn-drs.md
-          - add-prefix-filters.md
-          - changing-config.md
-          - add-redundant-gre-tunnels.md
-          - approve-redundant-gre-tunnels-across-accounts.md
-          - create-gre.md
-          - delete-connection.md
-          - deleting-gateway.md
-          - editing-connection.md
-          - displayroutereport.md
-          - testing-redundancy.md
-          - manage-redundancy-groups.md
+          - topic: adding-gateway.md
+            navtitle: Adding a connection
+          - topic: adding-ca.md
+            navtitle: Adding a cross-account connection
+          - topic: conn-vpn-regional.md
+            navtitle: Connecting a regional VPN gateway
+          - topic: conn-drs.md
+            navtitle: Connecting a dynamic route server (beta)
+          - topic: add-prefix-filters.md
+            navtitle: Prefix filters
+          - topic: changing-config.md
+            navtitle: Changing your configuration
+          - topic: add-redundant-gre-tunnels.md
+            navtitle: Adding and removing GRE tunnels
+          - topic: approve-redundant-gre-tunnels-across-accounts.md
+            navtitle: Approving redundant GRE requests
+          - topic: create-gre.md
+            navtitle: Creating a GRE tunnel connection
+          - topic: delete-connection.md
+            navtitle: Deleting a connection
+          - topic: deleting-gateway.md
+            navtitle: Deleting a transit gateway
+          - topic: editing-connection.md
+            navtitle: Editing a connection
+          - topic: displayroutereport.md
+            navtitle: Generating a route report
+          - topic: testing-redundancy.md
+            navtitle: Testing redundancy
+          - topic: manage-redundancy-groups.md
+            navtitle: Using redundancy groups
       - terraform.md
-      - set-up-environment.md
+      - topic: set-up-environment.md
+        navtitle: Setting up your API environment
       - topicgroup:
           label: Enhancing security
           topics:
           - topicgroup:
               label: Privately connecting to Transit Gateway
               topics:
-              - vpe.md
-              - cbr.md
-          - data-security.md
+              - topic: vpe.md
+                navtitle: Virtual private endpoints
+              - topic: cbr.md
+                navtitle: Context-based restrictions
+          - topic: data-security.md
+            navtitle: Securing your data
       - topicgroup:
           label: Observability
           topics:
-          - at_events.md
-          - monitoring.md
+          - topic: at_events.md
+            navtitle: Activity tracking events
+          - topic: monitoring.md
+            navtitle: Monitoring
       - topicgroup:
           label: Transit Gateway hazardous change remediation
           topics:
-          - hcr-pagination-support.md
-          - hcr-removing-restrictions.md
+          - topic: hcr-pagination-support.md
+            navtitle: Connection list pagination support
+          - topic: hcr-removing-restrictions.md
+            navtitle: Changes to advertised routes
   - navgroup:
       id: reference
       topics:
@@ -90,16 +121,22 @@ toc:
       - topicgroup:
           label: Transit Gateway CLI reference
           topics:
-          - transit-gateway-cli.md
+          - topic: transit-gateway-cli.md
+            navtitle: Transit Gateway CLI
           - cli-change-log.md
       - link:
           label: Terraform reference
           href: https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/tg_connection
-      - locations.md
-      - tg-responsibilities.md
-      - ha-dr.md
-      - data-portability.md
-      - service-dependency.md
+      - topic: locations.md
+        navtitle: Locations
+      - topic: tg-responsibilities.md
+        navtitle: Your responsibilities
+      - topic: ha-dr.md
+        navtitle: HA and disaster recovery
+      - topic: data-portability.md
+        navtitle: Data portability
+      - topic: service-dependency.md
+        navtitle: Service dependency map
   - navgroup:
       id: help
       topics:
@@ -108,18 +145,31 @@ toc:
       - topicgroup:
           label: Troubleshooting
           topics:
-          - verifying-connectivity.md
-          - conn-basics.md
-          - conn-firewalls.md
-          - conn-prefixes.md
-          - conn-nic.md
-          - conn-routing-vsi.md
-          - conn-gre.md
-          - error-messages-vpn-gateway.md
-          - ts-drs.md
-          - ts-drs-vpc-deletion.md
-          - ts-route-report-overlaps.md
-          - ts-regional-vpn-connection-pending.md
-          - ts-regional-vpn-failover.md
+          - topic: verifying-connectivity.md
+            navtitle: Verifying connectivity
+          - topic: conn-basics.md
+            navtitle: Connectivity issue basics
+          - topic: conn-firewalls.md
+            navtitle: Firewalls and gateway appliances
+          - topic: conn-prefixes.md
+            navtitle: Overlapping VPC prefixes and subnets
+          - topic: conn-nic.md
+            navtitle: Network interface card routing
+          - topic: conn-routing-vsi.md
+            navtitle: Routing in classic servers
+          - topic: conn-gre.md
+            navtitle: GRE tunnel connectivity issues
+          - topic: error-messages-vpn-gateway.md
+            navtitle: VPN gateway connection failures
+          - topic: ts-drs.md
+            navtitle: Dynamic route server failures (beta)
+          - topic: ts-drs-vpc-deletion.md
+            navtitle: VPC connection deletion (beta)
+          - topic: ts-route-report-overlaps.md
+            navtitle: Conflicting routes in a route report
+          - topic: ts-regional-vpn-connection-pending.md
+            navtitle: Regional VPN connection pending
+          - topic: ts-regional-vpn-failover.md
+            navtitle: Regional VPN zone failover
       - topic: getting-help.md
         navtitle: Getting help and support

@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2023, 2024
-lastupdated: "2023-02-01"
+  years: 2023, 2026
+lastupdated: "2026-12-04"
 
 keywords: overlapping routes
 
@@ -14,12 +14,12 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# How do I resolve conflicting routes in a route report?
+# How do I resolve conflicting routes in a transit gateway route report?
 {: #troubleshoot-route-report}
 {: troubleshoot}
 {: support}
 
-When you generate a route report, the results might display overlapping or conflicting routes.
+Learn how to resolve overlapping or conflicting routes in a {{site.data.keyword.tg_full}} route report, and when overlapping routes are intentional.
 {: shortdesc}
 
 Your generated report identifies any conflicting routes in the table's Conflict column.

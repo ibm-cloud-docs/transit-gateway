@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-07-06"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating and deleting prefix filters
+# Configuring prefix filters for transit gateway connections
 {: #adding-prefix-filters}
 
-Prefix filtering allows you to set an ordered list of filters that determine the routes your transit gateway should accept or deny. You can add optional prefix filters when you add connections while creating a transit gateway, or after a transit gateway is provisioned.
+Learn how to create and delete prefix filters for transit gateway connections to control which routes your transit gateway accepts or denies.
 {: shortdesc}
+
+You can add optional prefix filters when you add connections while creating a transit gateway, or after a transit gateway is provisioned.
 
 ## Before you begin
 {: #adding-prefix-filters-begin}

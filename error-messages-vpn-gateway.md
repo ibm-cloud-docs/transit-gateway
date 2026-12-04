@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-27"
+lastupdated: "2026-12-04"
 
 keywords: overlapping routes
 
@@ -19,7 +19,7 @@ content-type: troubleshoot
 {: troubleshoot}
 {: support}
 
-VPN connection creation can fail if tunnel IPs, subnets, or connection settings conflict. This topic helps identify the common causes and steps to resolve these issues.
+Resolve VPN gateway connection failures to a transit gateway in {{site.data.keyword.cloud}} that are caused by conflicting tunnel IPs, subnets, or connection settings.
 {: shortdesc}
 
 When creating a VPN connection to a transit gateway, the request fails with a `400 Bad Request` error. Possible error messages include:

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-04"
 
 keywords: dynamic route server, DRS, troubleshoot, connection failed
 
@@ -22,7 +22,7 @@ content-type: troubleshoot
 [Dynamic Route Server for VPC is a beta feature](/docs/transit-gateway?topic=transit-gateway-transit-gateway-release-notes#transit-gateway-drs) that is available for evaluation and testing purposes to select customers. Access is restricted to allowlisted accounts.
 {: beta}
 
-Dynamic route server connection creation can fail for several reasons, including missing prerequisites or unsupported parameters. This topic lists common error messages and how to resolve them.
+Learn how to resolve dynamic route server connection failures to a transit gateway in {{site.data.keyword.cloud}}, including error messages and missing prerequisites.
 {: shortdesc}
 
 When you create a dynamic route server connection to a transit gateway, the request fails. Possible error messages include:

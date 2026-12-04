@@ -2,7 +2,7 @@
 
 copyright:
   years: 2020, 2026
-lastupdated: "2026-09-29"
+lastupdated: "2026-12-04"
 
 keywords: editing, managing, manage, edit, add, connection
 
@@ -12,11 +12,13 @@ subcollection: transit-gateway
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a redundant GRE
+# Configuring redundant GRE connections on {{site.data.keyword.tg_full_notm}}
 {: #redundant-gre-connection}
 
-This connection type builds in redundancy and eliminates the need to schedule an outage when a transit gateway is taken offline for maintenance. This connection type allows Generic Routing Encapsulation (GRE) tunnels to be placed on different devices in the same zone and not flag overlapping routes that are in the redundant GRE's tunnels.
+Learn how to create a redundant GRE connection on {{site.data.keyword.tg_full}} to eliminate maintenance outages and improve network reliability.
 {: shortdesc}
+
+A redundant GRE connection allows GRE tunnels to be placed on different devices in the same zone and not flag overlapping routes that are in the redundant GRE's tunnels.
 
 Unlike an unbound GRE tunnel that can be connected to only classic networks, a redundant GRE tunnel can connect a transit gateway to either VPC or classic infrastructure endpoints.
 
@@ -228,7 +230,7 @@ JSON file:
 
 You can create a redundant Generic Routing Encapsulation (GRE) tunnel connection with the API.
 
-### Example Request
+### Example request
 {: #add-redundant-gre-connection-curl-api-request-example}
 
 This example shows how to create a redundant GRE:
@@ -265,7 +267,7 @@ curl -H "Content-Type: application/json" -X POST https://$TS_ENDPOINT/v1/transit
 ```
 {: pre}
 
-### Example Response
+### Example response
 {: #add-redundant-gre-connection-response-example}
 
 ```json
